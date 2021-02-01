@@ -2,34 +2,33 @@
 
 Description sentences here 
 
-### 1. Hosting on Heroku
+### 1. Hosting on Heroku (04/09/2021)
     
-### 2. User Authentication
+### 2. User Authentication (4/10/2021, 2 days)
 + New account creation & login
-+ Guest/demo login (? - I don't think FB has this)
++ User cannot access FB features unless logged in
++ Guest/demo login (? - I don't think FB has this???)
 
-### 3. A production README
+### 5. Friending (4/12/2021, 1 day)
++ A logged in user can 'friend' and 'unfriend' another user
++ Once friended, a logged in user can see friends' posted content & profile
 
-### 4. Profiles
-+ Adequate styling
-  + Profile pic, cover pic, user info
-  + Settings? Privacy?
-+ Smooth, bug-free navigation
-+ Adequate and appropriate seeds to demonstrate the feature
+### 6. Comments/posting (4/13/2021, 2 days)
++ A logged in user can post content: text, images, links
++ A logged in user can comment on a friend's post 
++ A logged in user can edit his/her posts and comments
 
-### 5. Friending 
-+ Adequate styling
-+ Smooth, bug-free navigation
-+ Adequate and appropriate seeds to demonstrate the feature
+### 4. Profiles (4/15/2021, 2 days)
++ A user's profile includes a picture, name, and cover photo, which is visible to user's friends
++ A user's profile takes in information, but only displays permitted information to friends/public
++ A user's profile displays a wall including his/her posts and associated comments
++ Settings? Privacy?
 
-### 6. Comments/posting
-+ Adequate styling
-+ Smooth, bug-free navigation
-+ Adequate and appropriate seeds to demonstrate the feature
+### 7. News Feed (4/17/2021, 1 day)
++ A logged in user's news feed scrolls endlessly
++ It includes posts with comments/likes from friends
 
-### 7. News Feed 
-+ Adequate styling
-  + Endless scrolling
-  + Display friends' posts
-+ Smooth, bug-free navigation
-+ Adequate and appropriate seeds to demonstrate the feature
+### 3. A production README (4/18/2021, 0.5 days)
+
+### Bonus: Likes (1 day)
++ A logged in user can like a friend's post or comment
