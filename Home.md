@@ -1,3 +1,3 @@
-Welcome to the EyeTome wiki!
+Welcome to the Friendbook wiki!
 
 +[MVP List](MVP-List)
