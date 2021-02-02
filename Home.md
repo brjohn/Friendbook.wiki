@@ -1,5 +1,7 @@
 Welcome to the Friendbook wiki!
 
+##Friendbook Design Documents
+
 +[MVP List](MVP-List)
 
 +[Schema](Schema)
