@@ -1,6 +1,6 @@
 Welcome to the Friendbook wiki!
 
-##Friendbook Design Documents
+## Friendbook Design Documents
 
 +[MVP List](MVP-List)
 
