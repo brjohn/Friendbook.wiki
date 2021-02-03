@@ -6,4 +6,4 @@ Welcome to the Friendbook wiki!
 
 +[Schema](Schema)
 
-+[Sample State](Sample State)
++[Sample State](Sample-State)
