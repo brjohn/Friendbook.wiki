@@ -72,3 +72,16 @@
 * `post_id` references `posts`
 * index on `commenter_id`
 * index on `post_id`
+
+## `likes`
+|Column Name|Data Type   |Details   |
+|---|---|---|
+|  `id` |  integer |  not null, primary key |
+|`likeable_id`|integer|not null, indexed, foreign key|
+|`likeable_type`|string|not null, indexed|
+|  `created_at` | datetime  |  not null |
+| `updated_at`  |  datetime |  not null |
+
+* `likeable_id` references a polymorphic association to `posts` or `comments`
+* index on `likeable_id`
+* index on `likeable_type`
