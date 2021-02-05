@@ -3,14 +3,17 @@
 |Column Name|Data Type   |Details   |
 |---|---|---|
 |  `id` |  integer |  not null, primary key |
-| `username`  | string  |  not null, indexed, unique |
+|`first_name`|string|not null|
+|`last_name`|string|not null|
+|`birthday`|date|not null|
+|`gender`|string|not null|
+|---|---|---|
 |  `email` |  string |  not null, indexed, unique |
 |  `password_digest` | string  |  not null |
 | `session_token`  |  string |  not null, indexed, unique |
 |  `created_at` | datetime  |  not null |
 | `updated_at`  |  datetime |  not null |
 
-* index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
@@ -25,20 +28,35 @@
 
 * `user_id` references `users`
 * `friend_id` references `users`
-* index on `user_id`
-* index on `friend_id`
+* index on `[user_id, friend_id], unique: true`
+
+## `requests`
+|Column Name|Data Type   |Details   |
+|---|---|---|
+|  `id` |  integer |  not null, primary key |
+| `requester_id`  | integer|  not null, indexed, foreign key |
+| `friend_requested_id`  | integer|  not null, indexed, foreign key |
+|  `created_at` | datetime  |  not null |
+| `updated_at`  |  datetime |  not null |
+
+* `requester_id` references `users`
+* `friend_requested_id` references `users`
+* index on `[requester_id, friend_requested_id], unique: true`
 
 ## `posts`
 |Column Name|Data Type   |Details   |
 |---|---|---|
 |  `id` |  integer |  not null, primary key |
 | `poster_id`  | integer|  not null, indexed, foreign key |
-|  `body` |  string |  not null |
+| `wall_owner_id`  | integer|  not null, indexed, foreign key |
+|  `body` |  string |   |
 |  `created_at` | datetime  |  not null |
 | `updated_at`  |  datetime |  not null |
 
 * `poster_id` references `users`
+* `wall_owner_id` references `users`
 * index on `poster_id`
+* index on `wall_owner_id`
 
 ## `comments`
 |Column Name|Data Type   |Details   |
