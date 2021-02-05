@@ -7,7 +7,7 @@
 ### `users`
 + `GET /api/users` - returns relevant users
 + `GET /api/users/:id` - returns a user
-+ `POST /api/users/:id` - sign up
++ `POST /api/users/:id` - signs up a new user
 + `PATCH /api/users/:id` - edits user information
 
 ### `session`
