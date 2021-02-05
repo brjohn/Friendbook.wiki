@@ -5,18 +5,23 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users` - returns the user information of displayed chirps and for the User Search feature
-+ `POST /api/users` - sign up
++ `GET /api/users` - returns relevant users
++ `GET /api/users/:id` - returns a user
++ `POST /api/users/:id` - sign up
++ `PATCH /api/users/:id` - edits user information
 
 ### `session`
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
 
 ### `friends`
-+ `GET /api/friends` - returns relevant friends (filtered by `data`/`params`)
-+ `GET /api/friends/:id` - returns friend
 + `POST /api/friends` - adds a friend
 + `DELETE /api/friends/:id` - removes a friend
+
+### `requests`
++ `POST /api/requests` - makes a friend request
++ `PATCH /api/requests/:id` - accepts a friend request
++ `DELETE /api/requests/:id` - declines a friend request
 
 ### `posts`
 + `GET /api/posts` - returns relevant posts (filtered by `data`/`params`)
@@ -29,3 +34,7 @@
 + `POST /api/comments` - comments on a post
 + `PATCH /api/comments/:id` - edits a comment
 + `DELETE /api/comments/:id` - removes a comment
+
+### `likes`
++ `POST /api/likes` - adds a like
++ `DELETE /api/likes/:id` - deletes a like
