@@ -7,12 +7,18 @@
 |`last_name`|string|not null|
 |`birthday`|date|not null|
 |`gender`|string|not null|
-|---|---|---|
 |  `email` |  string |  not null, indexed, unique |
 |  `password_digest` | string  |  not null |
 | `session_token`  |  string |  not null, indexed, unique |
 |  `created_at` | datetime  |  not null |
 | `updated_at`  |  datetime |  not null |
+|`bio`|text||
+|`work`|string||
+|`education`|string||
+|`current_city`|string||
+|`hometown`|string||
+|`relationship`|string||
+|`name_pronunciation`|string||
 
 * index on `email, unique: true`
 * index on `session_token, unique: true`
