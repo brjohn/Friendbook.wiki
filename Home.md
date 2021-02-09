@@ -1,4 +1,5 @@
 Welcome to the Friendbook wiki!
+[Live Link](Live-Link)
 
 ## Friendbook Design Documents
 
