@@ -25,7 +25,6 @@
 
 ### `posts`
 + `GET /api/posts` - returns relevant posts (filtered by `data`/`params`)
-+ `GET /api/posts/:id` - returns post
 + `POST /api/posts` - creates a post
 + `PATCH /api/posts/:id` - edits a post
 + `DELETE /api/posts/:id` - removes a post
